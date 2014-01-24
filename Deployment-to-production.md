@@ -19,7 +19,8 @@ $ sudo chown deployer:apache /var/www/howitzer_stat
 Override default settings in custom.yml with correct values
 ```
 cap deploy:setup
-cap deploy:cold
+cap deploy:update
+cap deploy:start
 ```
 
 ## On server again
