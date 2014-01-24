@@ -3,7 +3,8 @@
 ```
 $ sudo adduser -m deployer  
 $ sudo passwd deployer  
-$ sudo visudo deployer ALL=(ALL) NOPASSWD: ALL  
+$ sudo visudo
+// put next line to the end of file: deployer ALL=(ALL) NOPASSWD: ALL  
 $ su deployer  
 $ mkdir ~/.ssh  
 $ touch ~/.ssh/authorized_keys2  
@@ -16,18 +17,17 @@ $ sudo chown deployer:apache /var/www/howitzer_stat
 
 ## On local pc
 
-Override default settings in custom.yml with correct values
+Override default settings in custom.yml with correct values. For instance:
+
+```
+path_to_source: /home/deployer/howitzer_project
+domain: strongqa.com
+port: 8080
+```
+
+Execute commands from howitzer_stat folder
 ```
 cap deploy:setup
 cap deploy:update
 cap deploy:start
 ```
-
-## On server again
-
-```
-cd /var/www/howitzer_stat/shared
-mkdir config
-touch ./config/custom.yml
-```
-Put correct path_to_source in the file
