@@ -1,0 +1,1 @@
+Welcome to the howitzer_stat wiki!
