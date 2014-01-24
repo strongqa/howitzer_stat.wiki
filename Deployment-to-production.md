@@ -1,3 +1,6 @@
+## On server
+
+```
 $ sudo adduser -m deployer  
 $ sudo passwd deployer  
 $ sudo visudo deployer ALL=(ALL) NOPASSWD: ALL  
@@ -9,3 +12,21 @@ $ chmod -R 0700 ~/.ssh
 $ service sshd start 
 $ sudo mkdir /var/www/howitzer_stat  
 $ sudo chown deployer:apache /var/www/howitzer_stat
+```
+
+## On local pc
+
+Override default settings in custom.yml with correct values
+```
+cap deploy:setup
+cap deploy:cold
+```
+
+## On server again
+
+```
+cd /var/www/howitzer_stat/shared
+mkdir config
+touch ./config/custom.yml
+```
+Put correct path_to_source in the file
