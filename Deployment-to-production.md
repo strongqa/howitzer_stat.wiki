@@ -17,15 +17,18 @@ $ sudo chown deployer:apache /var/www/howitzer_stat
 
 ## On local pc
 
-Override default settings in custom.yml with correct values. For instance:
-
+1) Clone project and install gems
+```
+git clone git@github.com:romikoops/howitzer_stat.git
+bundle install
+```
+2) Override default settings in custom.yml with correct values. For instance:
 ```
 path_to_source: /home/deployer/howitzer_project
 domain: strongqa.com
 port: 8080
 ```
-
-Execute commands from howitzer_stat folder
+3) Execute commands from howitzer_stat folder
 ```
 cap deploy:setup
 cap deploy:update
