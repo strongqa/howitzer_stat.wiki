@@ -19,18 +19,18 @@ $ sudo chown deployer:apache /var/www/howitzer_stat
 
 1. Clone a project and install gems:
  ```
- git clone git@github.com:romikoops/howitzer_stat.git
- bundle install
+  git clone git@github.com:romikoops/howitzer_stat.git
+  bundle install
  ```
 2. Override the default settings in the custom.yml with the correct values, e.g.:
  ```
- path_to_source: /home/deployer/howitzer_project
- domain: strongqa.com
- port: 8080
+  path_to_source: /home/deployer/howitzer_project
+  domain: strongqa.com
+  port: 8080
  ```
 3. Execute commands from the howitzer_stat folder.
  ```
- cap deploy:setup
- cap deploy:update
- cap deploy:start
+  cap deploy:setup
+  cap deploy:update
+  cap deploy:start
  ```
