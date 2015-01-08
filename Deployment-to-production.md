@@ -18,9 +18,10 @@ $ sudo chown deployer:apache /var/www/howitzer_stat
 ## On Local PC
 
 1. Clone a project and install gems:
-  ```  git clone git@github.com:romikoops/howitzer_stat.git
-       bundle install
-  ```
+  ``` 
+ git clone git@github.com:romikoops/howitzer_stat.git
+ bundle install
+   ```
 2. Override the default settings in the custom.yml with the correct values, e.g.:
   ```
      path_to_source: /home/deployer/howitzer_project
