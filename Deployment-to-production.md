@@ -1,4 +1,4 @@
-## On server
+## On Server
 
 ```
 $ sudo adduser -m deployer  
@@ -15,20 +15,20 @@ $ sudo mkdir /var/www/howitzer_stat
 $ sudo chown deployer:apache /var/www/howitzer_stat
 ```
 
-## On local pc
+## On Local PC
 
-1) Clone project and install gems
+1. Clone a project and install gems:
 ```
 git clone git@github.com:romikoops/howitzer_stat.git
 bundle install
 ```
-2) Override default settings in custom.yml with correct values. For instance:
+2. Override the default settings in the custom.yml with the correct values, e.g.:
 ```
 path_to_source: /home/deployer/howitzer_project
 domain: strongqa.com
 port: 8080
 ```
-3) Execute commands from howitzer_stat folder
+3. Execute commands from the howitzer_stat folder.
 ```
 cap deploy:setup
 cap deploy:update
