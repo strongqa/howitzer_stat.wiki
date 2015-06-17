@@ -7,7 +7,7 @@
     cd ruby-build/
     ./install.sh
     ruby-build -v  <RubyVersion> /opt/ruby-<RubyVersion>/
-``
+```
 
     Where <RubyVersion> – is the desired Ruby version, e.g. 2.0.0-p353. For the complete list of versions available,            please refer to: https://github.com/sstephenson/ruby-build/tree/master/share/ruby-build
 
